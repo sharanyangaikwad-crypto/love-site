@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>💌</title>
+<style>
+body {font-family: Arial;background: linear-gradient(to right, #d8b4f8, #fbcfe8);text-align: center;padding: 20px;}
+button {padding: 10px 20px;border-radius: 10px;background: #a855f7;color: white;}
+</style>
+</head>
+<body>
+
+<h2>🔒 Enter Password</h2>
+<input type="password" id="password">
+<br><br>
+<button onclick="checkPassword()">Enter</button>
+<p id="error" style="color:red;"></p>
+
+<script>
+function checkPassword() {
+    if(document.getElementById("password").value === "081025") {
+        window.location.href = "first.html";
+    } else {
+        document.getElementById("error").innerText = "Wrong password 💔";
+    }
+}
+</script>
+
+</body>
+</html>
